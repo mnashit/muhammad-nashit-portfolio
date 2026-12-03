@@ -94,13 +94,14 @@
 
     <section class="contact-section" id="contact"><div class="section section-wrap contact-wrap">
       <div class="contact-copy"><div class="eyebrow light-eyebrow">HAVE SOMETHING IN MIND?</div><h2>Let's make<br>it <em>happen.</em></h2><p>Tell us a little about your idea. Share the details and we'll take it from there.</p><div class="contact-detail"><span>EMAIL</span><a href="#contact-form">Use the contact form ↗</a></div><div class="contact-detail"><span>INSTAGRAM</span><a href="https://www.instagram.com/_just.nashit_/" target="_blank" rel="noreferrer">Follow on Instagram ↗</a></div><div class="contact-detail"><span>GITHUB</span><a href="https://github.com/mnashit" target="_blank" rel="noreferrer">View GitHub profile ↗</a></div></div>
-      <form class="contact-form" id="contact-form">
+      <form class="contact-form" id="contact-form" novalidate>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="form-honey" style="position:absolute;left:-9999px;width:1px;height:1px" />
         <label>Your name<input name="name" type="text" placeholder="How should we call you?" required></label>
         <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
         <label>What do you need?<select name="service" required><option value="">Choose a service</option><option>Website / online store</option><option>Logo / brand identity</option><option>Graphic design</option><option>Something else</option></select></label>
         <label>Tell us about your project<textarea name="message" rows="4" placeholder="A few details about your idea..." required></textarea></label>
         <button class="button button-light" type="submit">Send inquiry <span>↗</span></button>
-        <p class="form-note" id="form-note">Your project enquiry will be sent directly to our studio inbox.</p>
+        <p class="form-note" id="form-note" role="status" aria-live="polite">Your project enquiry will be sent directly to our studio inbox.</p>
       </form>
     </div></section>
   </main>
