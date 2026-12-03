@@ -20,7 +20,7 @@ form?.addEventListener('submit',async event=>{
   button.textContent='Sending...';
   note.textContent='Sending your enquiry...';
   try{
-    const response=await fetch('https://formsubmit.co/ajax/mnashit536@gmail.com',{
+    const response=await fetch('https://formsubmit.co/ajax/d86a3028ead3b8ee92638257b7c5adc0',{
       method:'POST',
       headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify(data)
