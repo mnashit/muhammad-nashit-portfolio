@@ -48,3 +48,29 @@ h1 em,h2 em{color:var(--green)}
 .reveal{opacity:0;transform:translateY(28px) scale(.985);filter:blur(5px);clip-path:inset(0 0 8% 0);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.2,1),filter .75s ease,clip-path .75s ease}
 .reveal.visible{opacity:1;transform:translateY(0) scale(1);filter:blur(0);clip-path:inset(0 0 0 0)}
 @media(max-width:650px){.nav{background:var(--paper)}.hero-art{box-shadow:8px 8px 0 #d9d2c3}}
+
+
+/* Final polish: stronger studio signature and readable hero artwork typography */
+.site-header .brand-mark{
+  width:50px;height:50px;font-size:31px;flex:0 0 50px;
+  border:1.5px solid var(--gold);box-shadow:0 0 0 4px #c6a46b20;
+}
+.site-header .brand-orbit{width:61px;height:21px;border-color:#d9bd83}
+.site-header .brand-name{font-size:18px;letter-spacing:.13em}
+.site-header .brand-name span{font-size:9px;letter-spacing:.38em}
+.art-stamp{
+  left:8%;bottom:88px;z-index:6;
+  padding:15px 18px 14px;
+  color:#10271c;background:#f5f1e7;
+  border-left:4px solid #c6a46b;
+  box-shadow:7px 7px 0 #07110c55;
+  font-size:clamp(25px,3.2vw,36px);
+  line-height:.98;letter-spacing:-.07em;
+}
+.art-stamp span{color:#946b31}
+@media(max-width:650px){
+  .site-header .brand-mark{width:45px;height:45px;flex-basis:45px;font-size:28px}
+  .site-header .brand-orbit{width:55px;height:19px}
+  .site-header .brand-name{font-size:16px}
+  .art-stamp{left:7%;bottom:76px;padding:12px 14px;font-size:29px}
+}
