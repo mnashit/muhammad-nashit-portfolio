@@ -74,3 +74,9 @@ h1 em,h2 em{color:var(--green)}
   .site-header .brand-name{font-size:16px}
   .art-stamp{left:7%;bottom:76px;padding:12px 14px;font-size:29px}
 }
+
+
+/* Improve the wordmark contrast at the top of the site */
+.site-header .brand-name{font-size:19px;letter-spacing:.14em;color:#17251c}
+.site-header .brand-name span{color:#765324;font-size:10px;font-weight:800;letter-spacing:.34em;margin-top:4px}
+.site-header .brand-mark{color:#f5f1e7}
